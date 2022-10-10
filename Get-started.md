@@ -1,7 +1,9 @@
 # Get started
-1. To start integrating the module, download the file `video-player.js` and the `sources\` folder and move them to your project folder.
-2. Add the line `<script src="url/to/video-player.js"></script>` to the `<head>` block of the page where you plan to integrate the video player.
-3. Create the following HTML structure:
+## Download & integration
+To start integrating the module, download the file `video-player.js` and the `sources\` folder and move them to your project folder.
+Add the line `<script src="url/to/video-player.js"></script>` to the `<head>` block of the page where you plan to integrate the video player.
+## HTML structure
+Create the following HTML structure:
 ```
 <div class="video_wrapper">
 	<video src="https://url.com/url" id="video"></video>
@@ -29,6 +31,7 @@ To create a structure using the Emmet plugin, use this construction:
 ```
 .video_wrapper>video#video+.player_controls>(span.player_play_pause>img[src="sources/player_icons/pause.svg" alt="play"])+(span.player_mute>img[src="sources/player_icons/volume_on.svg" alt="volume on"])+(.player_volume>.player_volume_track+.player_volume_slider)+span.player_current_time+(.player_tracks>.player_track_full+.player_track_current)+span.player_full_time+span.player_fullscreen>img[src="sources/player_icons/fullscreen.svg" alt="fullscreen"]
 ```
+## CSS
 Add the following mandatory styles to your main css file (class names can be changed):
 ```
 .video_wrapper{
@@ -82,6 +85,7 @@ Add the following mandatory styles to your main css file (class names can be cha
 	pointer-events: none;
 }
 ```
+## JavaScript
 In your main JavaScript file, add approximately the following code:
 ```
 window.onload = ()=>{
