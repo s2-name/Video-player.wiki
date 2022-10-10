@@ -1,25 +1,6 @@
 # Class Player
 ## JS code:
 ```
-let log = console.log;
-
-// let controls = {
-// 	"wrapper": ".player_controls",    // .class | #id | tag
-// 	"play_pause": ".player_play_pause",
-// 	"mute": ".player_mute",
-// 	"volume": ".player_volume",
-// 	"volume_track": "player_volume_track",
-// 	"volume_slider": "player_volume_slider",
-// 	"current_time": ".player_current_time",
-// 	"full_time": ".player_full_time",
-// 	"tracks_wrapp": ".player_tracks",
-// 	"tracks_full": ".player_track_full",
-// 	"tracks_curr": ".player_track_current",
-// 	"fullscreen": ".player_fullscreen"
-// };
-
-
-
 class Player{
 	constructor(video_obj, wrapper, controls){
 		this.video = video_obj;
