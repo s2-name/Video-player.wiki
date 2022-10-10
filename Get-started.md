@@ -121,4 +121,4 @@ player.icons = {
 };
 ```
 You can use images in .png format.
-Instructions on how to change the color of an SVG image.
+[Instructions](https://github.com/s2-name/Video-player/wiki/How-to-change-the-color-of-SVG) on how to change the color of an SVG image.
