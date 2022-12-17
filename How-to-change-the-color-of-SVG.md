@@ -4,7 +4,7 @@ Let's consider two ways to change the color of an image in .SVG format.
 
 ## Using the constructor on the website
 
-In order to change the color of the SVG image, go to [website](https://www.iconfinder.com /), find the desired image and click "Open in color editor".
+In order to change the color of the SVG image, go to [website](https://www.iconfinder.com), find the desired image and click "Open in color editor".
 
 ![Open in color editor](https://user-images.githubusercontent.com/80480605/194882545-7f957260-fa2e-4650-abc2-0687f1824d95.png)
 
